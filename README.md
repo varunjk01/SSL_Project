@@ -143,7 +143,7 @@ Defines operational limits, persistence requirements, and notification rules. Sy
 Clone the repository and run the single launcher script:
 
 ```bash
-git clone https://github.com/god-of-rta/SSL_Project.git
+git clone https://github.com/varunjk01/SSL_Project.git
 cd SSL_Project
 chmod +x sysmon bin/*.sh run_tests.sh
 ./sysmon
